@@ -29,7 +29,7 @@ I care about clean architecture, type-safe APIs, and interfaces that feel fast. 
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| 🦷 **Halipa Dental Clinic System** | Clinic management and appointment system with online booking, live status tracking, and a staff operations portal (pilot system) | Private client project |
+| 🦷 **Halipa Dental Clinic System** | Clinic management and appointment system with online booking, live status tracking, and a staff operations portal (pilot system) | [[Live](https://halipa-dental.vercel.app/main) · [[Code](https://github.com/snowii-yukii/halipa-dental) |
 | 🔳 **QR Code Generator** | Fast, ad-free tool to generate and customize QR codes, with SVG, PNG, and PDF export | [Live](https://qrcodegenerator-virid.vercel.app) · [Code](https://github.com/snowii-yukii/qrcodegenerator) |
 | 🌦️ **WeatherPulse** | Weather dashboard with live data, hourly trends, and atmospheric metrics | [Live](https://weatherv2-inky.vercel.app) · [Code](https://github.com/snowii-yukii/weatherv2) |
 | 🎧 **Beats 3 Showcase** | Responsive product landing page with spring scroll animations | [Live](https://snowii-yukii.github.io/Responsive-Landing-Page/) · [Code](https://github.com/snowii-yukii/Responsive-Landing-Page) |
